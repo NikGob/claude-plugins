@@ -1,6 +1,6 @@
 {
   "name": "cache-pill",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "One tiny line above the prompt: last-turn prompt-cache hit rate and time left before the cache goes cold.",
   "types": "./types/index.d.ts",
   "userConfig": {
@@ -8,6 +8,7 @@
       "type": "string",
       "title": "Prompt-cache TTL",
       "description": "1h (subscription) or 5m (API key / usage credits).",
+      "options": ["1h", "5m"],
       "default": "1h"
     }
   }

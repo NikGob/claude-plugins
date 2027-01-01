@@ -15,7 +15,9 @@ One line above the prompt in the Claude desktop app's Code tab:
 
 The cache lifetime is 1 hour on a Claude subscription within plan usage, and 5 minutes with an API key or usage credits. Set it with `/plugin configure cache-pill@nikgob` (`1h` or `5m`).
 
-Reads only token counts the app already has. Makes no network calls and writes no files.
+The line follows Claude Code's `language` setting, or the system language when that is unset. Translated: English, Russian, Ukrainian, German, Spanish, French, Portuguese; anything else shows English. To add a language, edit `plugins/cache-pill/hooks/i18n.ts`.
+
+Reads only the token counts the app already has and the `language` setting. Makes no network calls and writes no files.
 
 ### Install
 

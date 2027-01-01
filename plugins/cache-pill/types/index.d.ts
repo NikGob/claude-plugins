@@ -1,4 +1,5 @@
 export type Turn = {
+  session: string
   at: number
   hit: number | null
   read: number
